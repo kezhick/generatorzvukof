@@ -1,5 +1,7 @@
-kivy
-numpy
+kivy==2.3.0
+kivymd==1.2.0
+numpy==1.26.4
 pygame
 pyaudio==0.2.11
 pydub==0.25.1
+pyaudioop
