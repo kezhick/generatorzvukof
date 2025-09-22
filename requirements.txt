@@ -1,0 +1,5 @@
+kivy
+numpy
+pygame
+pyaudio==0.2.11
+pydub==0.25.1
